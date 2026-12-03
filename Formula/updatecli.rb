@@ -5,13 +5,13 @@
 class Updatecli < Formula
   desc "A declarative update policy engine."
   homepage "https://updatecli.io/"
-  version "0.125.0"
+  version "0.126.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Darwin_x86_64.tar.gz"
-      sha256 "e2fcad79bcce6c281bb93bf8ee1826586490654a9ff961e22943945411b5a0bf"
+      url "https://github.com/updatecli/updatecli/releases/download/v0.126.0/updatecli_Darwin_x86_64.tar.gz"
+      sha256 "24f227d9e69c9bfb89912b6c300085bf42b8b2c4636834d6a974e627900ecc69"
 
       define_method(:install) do
         bin.install "updatecli"
@@ -22,8 +22,8 @@ class Updatecli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Darwin_arm64.tar.gz"
-      sha256 "3a5be069237c0e6b56387d16ab7290a953fff7a3b1a711d624ccdf61218458f2"
+      url "https://github.com/updatecli/updatecli/releases/download/v0.126.0/updatecli_Darwin_arm64.tar.gz"
+      sha256 "161b37024d263272347c9ab3d338ab6b7e614bc4c4149f2dbe445f054d83147b"
 
       define_method(:install) do
         bin.install "updatecli"
@@ -37,8 +37,8 @@ class Updatecli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Linux_x86_64.tar.gz"
-      sha256 "b3282d94ae3f54f3307356a647b91914d7bddfd96f900d137c105349dceabe08"
+      url "https://github.com/updatecli/updatecli/releases/download/v0.126.0/updatecli_Linux_x86_64.tar.gz"
+      sha256 "2f3f3fc8452b1d27ff7d98836781cd02c01148175251ad50555cda58c809fe53"
       define_method(:install) do
         bin.install "updatecli"
         bash_completion.install "completions/updatecli.bash" => "updatecli"
@@ -48,8 +48,8 @@ class Updatecli < Formula
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Linux_arm.tar.gz"
-      sha256 "4cfa7ab13c7fb3cd76ddf6e88e8fc80485e2c43c4562685a6649fc935c72b52b"
+      url "https://github.com/updatecli/updatecli/releases/download/v0.126.0/updatecli_Linux_arm.tar.gz"
+      sha256 "4ef62745fcefcd09c11cd036a3161aea5c9a6feaef00435f6ccdfdef302c18d9"
       define_method(:install) do
         bin.install "updatecli"
         bash_completion.install "completions/updatecli.bash" => "updatecli"
@@ -59,8 +59,8 @@ class Updatecli < Formula
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/updatecli/updatecli/releases/download/v0.125.0/updatecli_Linux_arm64.tar.gz"
-      sha256 "ede4d4057d09efb3f6ed0515ca6e67e0ce785f2608fcffae6d9f9313d6565ef7"
+      url "https://github.com/updatecli/updatecli/releases/download/v0.126.0/updatecli_Linux_arm64.tar.gz"
+      sha256 "3f4fd7982e24ecc42a225364e6a83b425f5ee2f29618d66d80d1c7f1c360c7a5"
       define_method(:install) do
         bin.install "updatecli"
         bash_completion.install "completions/updatecli.bash" => "updatecli"
